@@ -1,0 +1,6 @@
+# Repository pubblico: solo il sito compilato e questo file.
+# I sorgenti, configurazioni, dati e dipendenze restano sul PC.
+/*
+!/.gitignore
+!/docs/
+!/docs/**

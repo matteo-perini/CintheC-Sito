@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 300" role="img" aria-label="C in the C">
+  <g fill="#070807">
+    <path d="M12 169 116 0h256l-48 80H167l-53 89zM357 87 405 7l101 162H406z"/>
+    <path d="M32 188q4-8 15-8h120q12 0 8 12l-8 21H76l-18 50h91l-12 33H24Q-7 296 4 265Zm22 26-18 49h5l18-49Z" fill-rule="evenodd"/>
+    <path d="M372 188q4-8 15-8h114q11 0 7 12l-8 21h-90l-18 50h91l-12 33H364q-31 0-20-31Zm21 26-18 49h5l18-49Z" fill-rule="evenodd"/>
+    <g transform="translate(217,180) skewX(-17)">
+      <path d="M0 0h18v50H0zM25 0h18l18 25V0h18v50H62L43 25v25H25Z"/>
+    </g>
+    <g transform="translate(159,239) skewX(-17)">
+      <path d="M0 0h54v16H36v39H17V16H0ZM60 0h19v20h17V0h19v55H96V35H79v20H60Zm62 0h52v15h-33v5h29v14h-29v6h33v15h-52Z"/>
+    </g>
+  </g>
+</svg>
